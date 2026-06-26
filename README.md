@@ -12,7 +12,7 @@ A from-scratch reimplementation and training run of OpenAI's GPT-2 small (124M p
 | Parameters | 124M |
 | Training steps | ~19,000 |
 | Validation loss | ~11.0 → ~4.45 |
-| HellaSwag accuracy | <!-- fill in your number --> |
+| HellaSwag accuracy | 29.80% |
 | Dataset | FineWeb-Edu |
 | Hardware | Google Colab (T4 GPU) |
 
